@@ -134,6 +134,25 @@ def new_command(arg: str = typer.Argument(..., help="Description")):
 2. Implement export logic with FFmpeg
 3. Add to export registry
 
+## Git Workflow
+
+- **main**: Production-ready releases only
+- **develop**: Active development branch (base for all work)
+- **feature/\***: Feature branches off develop
+
+All work must be done on feature branches and merged via PR:
+```bash
+git checkout develop
+git pull origin develop
+git checkout -b feature/my-feature
+# ... make changes, commit ...
+git push -u origin feature/my-feature
+# Create PR: feature/* → develop
+# After review: develop → main for releases
+```
+
+Never commit directly to `main` or `develop`.
+
 ## CI/CD
 
 - **Pre-commit hooks**: ruff lint/format, mypy, gitleaks
