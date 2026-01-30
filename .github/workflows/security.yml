@@ -56,7 +56,7 @@ jobs:
         run: uv sync --frozen --dev
 
       - name: Run pip-audit
-        run: uv run pip-audit --strict --desc on
+        run: uv run pip-audit --strict --desc on --skip-editable
 
   # ===========================================================================
   # SAST - Bandit via Ruff
