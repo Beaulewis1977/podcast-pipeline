@@ -161,13 +161,95 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| (To be filled by roadmap) | | |
+| AUDIO-01 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-02 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-03 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-04 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-05 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-06 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-07 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-08 | Phase 2: Ingest and Transcribe | Pending |
+| AUDIO-09 | Phase 2: Ingest and Transcribe | Pending |
+| TRANS-01 | Phase 2: Ingest and Transcribe | Pending |
+| TRANS-02 | Phase 2: Ingest and Transcribe | Pending |
+| TRANS-03 | Phase 2: Ingest and Transcribe | Pending |
+| TRANS-04 | Phase 2: Ingest and Transcribe | Pending |
+| TRANS-05 | Phase 2: Ingest and Transcribe | Pending |
+| VIDEO-01 | Phase 2: Ingest and Transcribe | Pending |
+| VIDEO-02 | Phase 2: Ingest and Transcribe | Pending |
+| VIDEO-03 | Phase 2: Ingest and Transcribe | Pending |
+| VIDEO-04 | Phase 2: Ingest and Transcribe | Pending |
+| VIDEO-05 | Phase 2: Ingest and Transcribe | Pending |
+| VIDEO-06 | Phase 3: AI Analysis | Pending |
+| VIDEO-07 | Phase 3: AI Analysis | Pending |
+| GRAPH-01 | Phase 6: Render and Export | Pending |
+| GRAPH-02 | Phase 6: Render and Export | Pending |
+| GRAPH-03 | Phase 6: Render and Export | Pending |
+| GRAPH-04 | Phase 6: Render and Export | Pending |
+| GRAPH-05 | Phase 6: Render and Export | Pending |
+| GRAPH-06 | Phase 6: Render and Export | Pending |
+| AI-01 | Phase 3: AI Analysis | Pending |
+| AI-02 | Phase 3: AI Analysis | Pending |
+| AI-03 | Phase 3: AI Analysis | Pending |
+| AI-04 | Phase 3: AI Analysis | Pending |
+| AI-05 | Phase 3: AI Analysis | Pending |
+| AI-06 | Phase 3: AI Analysis | Pending |
+| AI-07 | Phase 3: AI Analysis | Pending |
+| AI-08 | Phase 3: AI Analysis | Pending |
+| AI-09 | Phase 3: AI Analysis | Pending |
+| AI-10 | Phase 3: AI Analysis | Pending |
+| AI-11 | Phase 3: AI Analysis | Pending |
+| AI-12 | Phase 3: AI Analysis | Pending |
+| RSRCH-01 | Phase 4: Research Integration | Pending |
+| RSRCH-02 | Phase 4: Research Integration | Pending |
+| RSRCH-03 | Phase 4: Research Integration | Pending |
+| RSRCH-04 | Phase 4: Research Integration | Pending |
+| RSRCH-05 | Phase 4: Research Integration | Pending |
+| EXPORT-01 | Phase 6: Render and Export | Pending |
+| EXPORT-02 | Phase 6: Render and Export | Pending |
+| EXPORT-03 | Phase 6: Render and Export | Pending |
+| EXPORT-04 | Phase 6: Render and Export | Pending |
+| EXPORT-05 | Phase 6: Render and Export | Pending |
+| EXPORT-06 | Phase 6: Render and Export | Pending |
+| EXPORT-07 | Phase 6: Render and Export | Pending |
+| EXPORT-08 | Phase 6: Render and Export | Pending |
+| EXPORT-09 | Phase 6: Render and Export | Pending |
+| EXPORT-10 | Phase 6: Render and Export | Pending |
+| EXPORT-11 | Phase 6: Render and Export | Pending |
+| EXPORT-12 | Phase 6: Render and Export | Pending |
+| UI-01 | Phase 5: Review Dashboard | Pending |
+| UI-02 | Phase 5: Review Dashboard | Pending |
+| UI-03 | Phase 5: Review Dashboard | Pending |
+| UI-04 | Phase 5: Review Dashboard | Pending |
+| UI-05 | Phase 5: Review Dashboard | Pending |
+| UI-06 | Phase 5: Review Dashboard | Pending |
+| UI-07 | Phase 5: Review Dashboard | Pending |
+| UI-08 | Phase 5: Review Dashboard | Pending |
+| UI-09 | Phase 5: Review Dashboard | Pending |
+| UI-10 | Phase 5: Review Dashboard | Pending |
+| UI-11 | Phase 5: Review Dashboard | Pending |
+| UI-12 | Phase 5: Review Dashboard | Pending |
+| UI-13 | Phase 5: Review Dashboard | Pending |
+| UI-14 | Phase 5: Review Dashboard | Pending |
+| UI-15 | Phase 5: Review Dashboard | Pending |
+| UI-16 | Phase 5: Review Dashboard | Pending |
+| UI-17 | Phase 5: Review Dashboard | Pending |
+| UI-18 | Phase 5: Review Dashboard | Pending |
+| CLI-01 | Phase 1: Foundation and CLI | Pending |
+| CLI-02 | Phase 1: Foundation and CLI | Pending |
+| CLI-03 | Phase 1: Foundation and CLI | Pending |
+| CLI-04 | Phase 1: Foundation and CLI | Pending |
+| CLI-05 | Phase 1: Foundation and CLI | Pending |
+| CLI-06 | Phase 1: Foundation and CLI | Pending |
+| CLI-07 | Phase 1: Foundation and CLI | Pending |
+| CLI-08 | Phase 1: Foundation and CLI | Pending |
+| CLI-09 | Phase 1: Foundation and CLI | Pending |
 
 **Coverage:**
 - v1 requirements: 64 total
-- Mapped to phases: 0
-- Unmapped: 64 (pending roadmap)
+- Mapped to phases: 64
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-01-29*
-*Last updated: 2026-01-29 after initial definition*
+*Last updated: 2026-01-29 (roadmap traceability added)*
